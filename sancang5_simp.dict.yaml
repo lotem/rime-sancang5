@@ -1,0 +1,14 @@
+# encoding: utf-8
+#
+# 三码仓颉（简化字）
+#
+# License: LGPL
+
+---
+name: sancang5_simp
+version: '1.0'
+sort: by_weight
+vocabulary: essay-zh-hans
+import_tables:
+  - sancang5
+...
