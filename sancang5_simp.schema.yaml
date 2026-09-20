@@ -3,7 +3,7 @@
 
 schema:
   schema_id: sancang5_simp
-  name: 三码仓颉（五代）简化字
+  name: 三码仓颉·五代简化字
   version: '1.0'
   author:
     - 三苍法师 <https://github.com/lotem>
